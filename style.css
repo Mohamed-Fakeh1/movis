@@ -2,7 +2,7 @@ a{
     transition: all ease-in-out 0.4s;
 }
 body{
-    background-color:rgba(0, 0, 0, 0.358);
+    background-color: black;
 }
 
 .container{
@@ -29,5 +29,6 @@ body{
 .container a:hover{
     /* transform: scaleX(2); */
     width: 20%;
+
 
 }
